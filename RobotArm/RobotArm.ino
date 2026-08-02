@@ -49,7 +49,7 @@ namespace Config {
   const uint16_t PLAY_STEP_MS   = 50;       // delay per degree moving to start
   const uint16_t PLAY_START_MS  = 2000;     // pause before replaying the sequence
 
-  const bool     LOOP_PLAYBACK  = false;    // true = repeat until Play turned off
+  const bool     LOOP_PLAYBACK  = true;     // true = repeat until Play turned off
 }
 
 // ----------------------------------------------------------------------------
